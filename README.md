@@ -10,11 +10,13 @@ The progression of time has granted us continuous advancements in technology. Wi
 
 <h2>Goal</h2>
 
-I pursued a dual academic pathway, completing a Master of Science in Health Physics alongside a Graduate Certificate in Radiological Physics, with the intention of applying my technical training within a hospital-based research environment. I aim to contribute to supporting radiation laboratory operations, radiation safety practices, and instrumentation and hope to apply my background in radiation physics, measurement, and laboratory research to support ongoing investigations, by implementing radiation protection principles, regulatory requirements, and ALARA practices.
+Completed dual enrollment with a Master of Applied Science in Health Physics alongside a Graduate Certificate in Radiological Physics, with the intention of applying my technical training within a hospital-based research environment. I aim to contribute to supporting radiation laboratory operations, radiation safety practices, and instrumentation by implementing radiation protection principles, regulatory requirements, and ALARA practices to advance the missions of professional institutions.
 
 <h2>Computational Work</h2>
 
-The purpose of this GitHub profile is to show my current and past work via coding. I'm no computer programmer, however, it is important to understand coding to form productive computational tools that may help in the field of radiation physics. Past projects include radiation dose assessments based on ICRP Publication 103 methodologies, via Mathematica. Another project, outside of health physics and more so in general physics, involves a light diffraction simulator.
+I'm no computer programmer, however, it is important to understand coding to form productive computational tools that may help in the field of radiation physics.
+
+Past projects include radiation dose assessments based on ICRP Publication 103 methodologies, via Mathematica. Another project, outside of health physics and more so in general physics, involves a light diffraction simulator.
   
 </p>
 

@@ -5,11 +5,11 @@
 
 <p>
 
-The progression of time is granting us a closer approach to future space missions and the growing use for nuclear power, so the need for advanced radiation protection is critical. As a Master’s Student in Health Physics at the Illinois Institute of Technology, I am dedicated to ensuring human safety in harsh environments where radiation is present, whether in space, or on Earth.
+The progression of time has granted us continuous advancements in technology. With radiation becoming an increasingly valuable tool in the diagnostics and treatment of patients, the growing sophistication of these technologies requires us to ensure that radiation protection, safety, and optimization remain top priorities in patient care.
 
 <h2>Computational Work</h2>
 
-The purpose of this GitHub profile is to show my current and past work via coding. I'm no computer programmer, however, it is important to understand coding to form productive computational tools that may help in the field of physics. Past projects include radiation dose assessments based on ICRP Publication 103 methodologies, via Mathematica. Another project, outside of health physics and more so in general physics, involves a light diffraction simulator. 
+The purpose of this GitHub profile is to show my current and past work via coding. I'm no computer programmer, however, it is important to understand coding to form productive computational tools that may help in the field of radiation physics. Past projects include radiation dose assessments based on ICRP Publication 103 methodologies, via Mathematica. Another project, outside of health physics and more so in general physics, involves a light diffraction simulator. 
 
 Other projects in this GitHub page of mine, involve personal projects, such as a photoelectric effect simulator, in the form of a videogame (still in progress), to be published in the form of an arcade game (one day...). 
   

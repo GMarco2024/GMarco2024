@@ -3,7 +3,7 @@
 </div>
 <h1>Hello, my name is Marco Gonzalez!</h1>
 
-<p>
+<p style="text-indent: 2em;">
 
 The progression of time has granted us continuous advancements in technology. With radiation becoming an increasingly valuable tool in the diagnostics and treatment of patients, the growing sophistication of these technologies requires us to ensure that radiation protection, safety, and optimization remain top priorities in patient care.
 
